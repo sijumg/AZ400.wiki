@@ -1,5 +1,6 @@
 # Azure Repo Demo and Git WorkFlow
-Import a Repository
+
+## Import a Repository
 
 ![image](https://user-images.githubusercontent.com/50022305/158273096-0f36b733-fa9b-43ce-8eb1-04c45459c19b.png)
 
@@ -36,6 +37,7 @@ Made a change to the README file and now we will follow the Git process.
 
 ![image](https://user-images.githubusercontent.com/50022305/158284443-86729ec4-ed3c-4ef0-a3c7-0c456f4c224a.png)
 
+## Update Local repository and push changes to remote repo
 Make changes, add changes, commit changes and push
 
 ADD COMMIT PUSH
@@ -64,6 +66,21 @@ Changes are reflected in Azure Repo, and also comes up in commit
 
 ![image](https://user-images.githubusercontent.com/50022305/158285601-5eedbb7f-25ab-444b-8d40-26cfd189b66c.png)
 ![image](https://user-images.githubusercontent.com/50022305/158285637-9804ebe9-a45d-47f8-9c80-2dce0f44e19b.png)
+
+git remote show origin\
+Show the origin URL\
+![image](https://user-images.githubusercontent.com/50022305/158287665-8ef87986-23d2-4263-b7ab-b3f44521096d.png)
+
+
+## Update remote repo and pull those changes from Azure repo to local repo.
+### update and commit in Azure Repo.\
+![image](https://user-images.githubusercontent.com/50022305/158285938-932fdcb0-dd3c-4d89-97b1-ca41f406308d.png)
+
+### git fetch origin\
+![image](https://user-images.githubusercontent.com/50022305/158288170-1950c115-9777-4829-8144-1e7fdd9995ab.png)
+
+### git pull \
+![image](https://user-images.githubusercontent.com/50022305/158288228-918f6df1-6bb1-44fb-8a85-66923f81277a.png)
 
 
 
