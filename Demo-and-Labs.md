@@ -26,5 +26,32 @@ Provide PAT
 ![image](https://user-images.githubusercontent.com/50022305/158275639-01a58d55-60df-478d-b4d6-4e75a7432018.png)
 ![image](https://user-images.githubusercontent.com/50022305/158275700-73deb180-2b3c-49aa-821a-9c8f0be68609.png)
 
+Made a change to the README file and now we will follow the Git process.
+![image](https://user-images.githubusercontent.com/50022305/158284443-86729ec4-ed3c-4ef0-a3c7-0c456f4c224a.png)
+
+Make changes, add changes, commit changes and push.
+ADD COMMIT PUSH
+
+git Status
+![image](https://user-images.githubusercontent.com/50022305/158284654-09a5d22f-515a-449d-a793-aed7ed4cb048.png)
+
+git add
+![image](https://user-images.githubusercontent.com/50022305/158284760-819fe4e3-b50d-46dc-ad3d-6dc9b0d6f549.png)
+
+git commit - Commit the changes to local git repository.
+![image](https://user-images.githubusercontent.com/50022305/158284917-7a033d8c-54c1-43e9-8847-a73d8db27450.png)
+
+git push
+As we see our local branch is ahead of the remote repository by 1 commit, so now we will push local commit into remote azure repository.
+and merge the changes into remote repo
+if multiple branches we can specify which branch we are pushing into.
+![image](https://user-images.githubusercontent.com/50022305/158285173-91c510fb-c005-4f6c-b531-df81b757b8ae.png)
+
+
+
+
+
+
+
 
 
