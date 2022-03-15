@@ -60,6 +60,12 @@ if multiple branches we can specify which branch we are pushing into.
 
 ![image](https://user-images.githubusercontent.com/50022305/158285173-91c510fb-c005-4f6c-b531-df81b757b8ae.png)
 
+Changes are reflected in Azure Repo, and also comes up in commit
+
+![image](https://user-images.githubusercontent.com/50022305/158285601-5eedbb7f-25ab-444b-8d40-26cfd189b66c.png)
+![image](https://user-images.githubusercontent.com/50022305/158285637-9804ebe9-a45d-47f8-9c80-2dce0f44e19b.png)
+
+
 
 
 
